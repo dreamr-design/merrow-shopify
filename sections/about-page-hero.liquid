@@ -1,0 +1,35 @@
+<section class="page-hero">
+      <div class="container page-hero-grid">
+        <div>
+          <p class="kicker">{{ section.settings.text }}</p>
+          <h1>A small firm, <span class="accent">on purpose.</span></h1>
+        </div>
+        <p class="lead">{{ section.settings.text_2 }}</p>
+      </div>
+    </section>
+
+{% schema %}
+{
+  "name": "A small firm, on purpose.",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "About the firm"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "Six principals, two offices, and a rule we have kept since 1998: no one here carries more than fourteen houses at a time."
+    }
+  ],
+  "presets": [
+    {
+      "name": "A small firm, on purpose.",
+      "category": "About"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,66 @@
+<section class="section" aria-labelledby="values-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="kicker">{{ section.settings.text }}</p>
+            <h2 id="values-title">{{ section.settings.heading }}</h2>
+          </div>
+        </div>
+        <div class="values">
+          <div class="value"><h3><span class="accent">i.</span> Discretion before exposure</h3><p>{{ section.settings.text_2 }}</p></div>
+          <div class="value"><h3><span class="accent">ii.</span> Fewer houses, better sold</h3><p>{{ section.settings.text_3 }}</p></div>
+          <div class="value"><h3><span class="accent">iii.</span> Fees in writing, in public</h3><p>{{ section.settings.text_4 }}</p></div>
+          <div class="value"><h3><span class="accent">iv.</span> Local for good</h3><p>{{ section.settings.text_5 }}</p></div>
+        </div>
+      </div>
+    </section>
+
+{% schema %}
+{
+  "name": "Four rules we have...",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "Principles"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Four rules we have not broken"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "We start every sale privately. A house goes public only when that serves the seller, never because it serves our marketing."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_3",
+      "label": "Text 3",
+      "default": "Fourteen listings per principal, at most. When we are full, we say so and recommend someone else."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_4",
+      "label": "Text 4",
+      "default": "One published rate for each mandate, the same for every client. No side deals, no surprise invoices."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_5",
+      "label": "Text 5",
+      "default": "Every principal lives within twenty minutes of the houses they sell, and plans to stay there."
+    }
+  ],
+  "presets": [
+    {
+      "name": "Four rules we have...",
+      "category": "About"
+    }
+  ]
+}
+{% endschema %}

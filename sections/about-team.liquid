@@ -1,0 +1,153 @@
+<section class="section band-stone" aria-labelledby="team-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="kicker">{{ section.settings.text }}</p>
+            <h2 id="team-title">Six people, <span class="accent">one name on every mandate.</span></h2>
+          </div>
+          <p class="muted">{{ section.settings.text_2 }}</p>
+        </div>
+        <ul class="team">
+          <li class="person"><span class="monogram" aria-hidden="true">HM</span><div><h3>{{ section.settings.heading }}</h3><p class="role">{{ section.settings.text_3 }}</p><p>{{ section.settings.text_4 }}</p></div></li>
+          <li class="person"><span class="monogram" aria-hidden="true">JL</span><div><h3>{{ section.settings.heading_2 }}</h3><p class="role">{{ section.settings.text_5 }}</p><p>{{ section.settings.text_6 }}</p></div></li>
+          <li class="person"><span class="monogram" aria-hidden="true">PA</span><div><h3>{{ section.settings.heading_3 }}</h3><p class="role">{{ section.settings.text_7 }}</p><p>{{ section.settings.text_8 }}</p></div></li>
+          <li class="person"><span class="monogram" aria-hidden="true">MW</span><div><h3>{{ section.settings.heading_4 }}</h3><p class="role">{{ section.settings.text_9 }}</p><p>{{ section.settings.text_10 }}</p></div></li>
+          <li class="person"><span class="monogram" aria-hidden="true">DO</span><div><h3>{{ section.settings.heading_5 }}</h3><p class="role">{{ section.settings.text_11 }}</p><p>{{ section.settings.text_12 }}</p></div></li>
+          <li class="person"><span class="monogram" aria-hidden="true">TC</span><div><h3>{{ section.settings.heading_6 }}</h3><p class="role">{{ section.settings.text_13 }}</p><p>{{ section.settings.text_14 }}</p></div></li>
+        </ul>
+      </div>
+    </section>
+
+{% schema %}
+{
+  "name": "Six people, one name...",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "The principals"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "You will meet your principal at the first walk-through and see them at the closing table. Nobody hands your house to a junior associate."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Honor Merrow"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_3",
+      "label": "Text 3",
+      "default": "Founding principal"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_4",
+      "label": "Text 4",
+      "default": "Sold her first house in Belle Haven in 1991. Keeps the private buyer list and runs every private treaty sale."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_2",
+      "label": "Heading 2",
+      "default": "Julian Lisle"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_5",
+      "label": "Text 5",
+      "default": "Founding principal"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_6",
+      "label": "Text 6",
+      "default": "A former trusts lawyer. Leads estate mandates and any negotiation that has started to go sideways."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_3",
+      "label": "Heading 3",
+      "default": "Priya Anand"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_7",
+      "label": "Text 7",
+      "default": "Principal, Darien and New Canaan"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_8",
+      "label": "Text 8",
+      "default": "Trained as an architect. Reads a floor plan faster than most people read a menu, and prices accordingly."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_4",
+      "label": "Heading 4",
+      "default": "Margaux Whitcombe"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_9",
+      "label": "Text 9",
+      "default": "Principal, Westport"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_10",
+      "label": "Text 10",
+      "default": "Opened the Church Lane office in 2011. Knows every waterfront lot between Compo Beach and Saugatuck Shores."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_5",
+      "label": "Heading 5",
+      "default": "Desmond Okafor"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_11",
+      "label": "Text 11",
+      "default": "Principal, buyer search"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_12",
+      "label": "Text 12",
+      "default": "Finds houses that are not for sale yet. Two thirds of his buyers close on a house that was never listed."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_6",
+      "label": "Heading 6",
+      "default": "Theo Castellane"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_13",
+      "label": "Text 13",
+      "default": "Director of the studio"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_14",
+      "label": "Text 14",
+      "default": "Leads film, photography and the preparation crew. Believes every house has one hour of perfect light."
+    }
+  ],
+  "presets": [
+    {
+      "name": "Six people, one name...",
+      "category": "About"
+    }
+  ]
+}
+{% endschema %}

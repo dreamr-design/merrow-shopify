@@ -1,0 +1,32 @@
+{
+  "wrapper": "main#main",
+  "sections": {
+    "pagehero": {
+      "type": "pricing-page-hero",
+      "settings": {}
+    },
+    "mandates": {
+      "type": "pricing-mandates",
+      "settings": {}
+    },
+    "compare": {
+      "type": "pricing-compare",
+      "settings": {}
+    },
+    "plain": {
+      "type": "pricing-plain",
+      "settings": {}
+    },
+    "feescta": {
+      "type": "pricing-fees-cta",
+      "settings": {}
+    }
+  },
+  "order": [
+    "pagehero",
+    "mandates",
+    "compare",
+    "plain",
+    "feescta"
+  ]
+}

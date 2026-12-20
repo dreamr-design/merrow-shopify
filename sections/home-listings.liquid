@@ -1,0 +1,200 @@
+<section class="section band-stone" id="listings" aria-labelledby="listings-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="kicker">{{ section.settings.text }}</p>
+            <h2 id="listings-title">{{ section.settings.heading }}</h2>
+          </div>
+          <p class="muted">{{ section.settings.text_2 }}</p>
+        </div>
+
+        <div class="listings">
+          <article class="dossier dossier-feature">
+            <figure class="dossier-photo">
+              <img src="{{ 'img-tidewater.jpg' | asset_url }}" width="1600" height="1067" loading="lazy" alt="A white shingle-style house with a wraparound porch and steep gables, set on a wide green lawn">
+              <span class="plate">No. 02</span>
+              <span class="status">Waterfront</span>
+            </figure>
+            <div class="dossier-body">
+              <p class="dossier-place">{{ section.settings.text_3 }}</p>
+              <h3>{{ section.settings.heading_2 }}</h3>
+              <p class="dossier-note">{{ section.settings.text_4 }}</p>
+              <p class="dossier-price">{{ section.settings.text_5 }}</p>
+              <div class="specs">
+                <div><strong>6</strong>Beds</div>
+                <div><strong>7.5</strong>Baths</div>
+                <div><strong>1.9</strong>Acres</div>
+                <div><strong>8,420</strong>Sq ft</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="dossier">
+            <figure class="dossier-photo">
+              <img src="{{ 'img-hollow-ridge.jpg' | asset_url }}" width="1600" height="1067" loading="lazy" alt="A timber house with steep gables and glowing windows at dusk, set among tall trees">
+              <span class="plate">No. 03</span>
+              <span class="status">Offered</span>
+            </figure>
+            <div class="dossier-body">
+              <p class="dossier-place">{{ section.settings.text_6 }}</p>
+              <h3>{{ section.settings.heading_3 }}</h3>
+              <p class="dossier-price">{{ section.settings.text_7 }}</p>
+              <div class="specs">
+                <div><strong>5</strong>Beds</div>
+                <div><strong>5.5</strong>Baths</div>
+                <div><strong>4.2</strong>Acres</div>
+                <div><strong>6,100</strong>Sq ft</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="dossier">
+            <figure class="dossier-photo">
+              <img src="{{ 'img-cedar-pavilion.jpg' | asset_url }}" width="1600" height="1067" loading="lazy" alt="A cedar-clad modern house behind a black board fence, with a wide glazed upper floor">
+              <span class="plate">No. 04</span>
+              <span class="status">New</span>
+            </figure>
+            <div class="dossier-body">
+              <p class="dossier-place">{{ section.settings.text_8 }}</p>
+              <h3>{{ section.settings.heading_4 }}</h3>
+              <p class="dossier-price">{{ section.settings.text_9 }}</p>
+              <div class="specs">
+                <div><strong>4</strong>Beds</div>
+                <div><strong>4</strong>Baths</div>
+                <div><strong>0.6</strong>Acres</div>
+                <div><strong>3,980</strong>Sq ft</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="dossier">
+            <figure class="dossier-photo">
+              <img src="{{ 'img-mill-pond.jpg' | asset_url }}" width="1066" height="1600" loading="lazy" alt="A modern house in dark panels and warm slatted wood, its entrance lit at dusk">
+              <span class="plate">No. 05</span>
+              <span class="status">Under contract</span>
+            </figure>
+            <div class="dossier-body">
+              <p class="dossier-place">{{ section.settings.text_10 }}</p>
+              <h3>{{ section.settings.heading_5 }}</h3>
+              <p class="dossier-price">{{ section.settings.text_11 }}</p>
+              <div class="specs">
+                <div><strong>5</strong>Beds</div>
+                <div><strong>6</strong>Baths</div>
+                <div><strong>1.1</strong>Acres</div>
+                <div><strong>5,640</strong>Sq ft</div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+{% schema %}
+{
+  "name": "Offered this season",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "Current listings"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Offered this season"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "Each house below has a full dossier: survey, plans, disclosures and a film by our in-house studio. Ask for it and a principal will walk you through the house in person."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_3",
+      "label": "Text 3",
+      "default": "Belle Haven, Greenwich"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_2",
+      "label": "Heading 2",
+      "default": "Tidewater House"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_4",
+      "label": "Text 4",
+      "default": "An 1897 shingle-style house restored over four years, with a deepwater dock and the last unbroken porch view of the harbor."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_5",
+      "label": "Text 5",
+      "default": "$14,750,000"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_6",
+      "label": "Text 6",
+      "default": "Round Hill, Greenwich"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_3",
+      "label": "Heading 3",
+      "default": "Hollow Ridge"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_7",
+      "label": "Text 7",
+      "default": "$6,450,000"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_8",
+      "label": "Text 8",
+      "default": "Compo Beach, Westport"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_4",
+      "label": "Heading 4",
+      "default": "The Cedar Pavilion"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_9",
+      "label": "Text 9",
+      "default": "$4,875,000"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_10",
+      "label": "Text 10",
+      "default": "Noroton, Darien"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_5",
+      "label": "Heading 5",
+      "default": "Mill Pond Glass House"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_11",
+      "label": "Text 11",
+      "default": "$7,200,000"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Offered this season",
+      "category": "Home"
+    }
+  ]
+}
+{% endschema %}

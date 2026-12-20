@@ -1,0 +1,37 @@
+{
+  "wrapper": "main#main",
+  "sections": {
+    "hero": {
+      "type": "home-hero",
+      "settings": {}
+    },
+    "listings": {
+      "type": "home-listings",
+      "settings": {}
+    },
+    "services": {
+      "type": "home-services",
+      "settings": {}
+    },
+    "treaty": {
+      "type": "home-treaty",
+      "settings": {}
+    },
+    "voices": {
+      "type": "home-voices",
+      "settings": {}
+    },
+    "valuation": {
+      "type": "home-valuation",
+      "settings": {}
+    }
+  },
+  "order": [
+    "hero",
+    "listings",
+    "services",
+    "treaty",
+    "voices",
+    "valuation"
+  ]
+}

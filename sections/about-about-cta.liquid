@@ -1,0 +1,103 @@
+<section class="section band-stone" aria-labelledby="about-cta-title">
+      <div class="container cta-grid">
+        <div>
+          <p class="kicker">{{ section.settings.text }}</p>
+          <h2 id="about-cta-title">Coffee on Greenwich Avenue, <span class="accent">no agenda.</span></h2>
+          <p class="lead">{{ section.settings.text_2 }}</p>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="{{ section.settings.button_url | default: '/pages/contact' }}">{{ section.settings.button | escape }}</a>
+            <a class="btn btn-ghost" href="{{ section.settings.button_2_url | default: '/pages/pricing' }}">{{ section.settings.button_2 | escape }}</a>
+          </div>
+        </div>
+        <div class="offices">
+          <div class="office"><h3>{{ section.settings.heading }}</h3><p>214 Greenwich Avenue<br>Greenwich, CT 06830<br><a href="{{ section.settings.link_url | default: 'tel:+12035550148' }}">{{ section.settings.link | escape }}</a></p></div>
+          <div class="office"><h3>{{ section.settings.heading_2 }}</h3><p>9 Church Lane<br>Westport, CT 06880<br><a href="{{ section.settings.link_2_url | default: 'tel:+12035550172' }}">{{ section.settings.link_2 | escape }}</a></p></div>
+        </div>
+      </div>
+    </section>
+
+{% schema %}
+{
+  "name": "Coffee on Greenwich...",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "Meet us"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "Thinking about selling next year, or the year after? Come and talk it through with a principal before you decide anything."
+    },
+    {
+      "type": "text",
+      "id": "button",
+      "label": "Button",
+      "default": "Arrange a conversation"
+    },
+    {
+      "type": "url",
+      "id": "button_url",
+      "label": "Button: goes to",
+      "info": "Empty goes to /pages/contact"
+    },
+    {
+      "type": "text",
+      "id": "button_2",
+      "label": "Button 2",
+      "default": "See our fees"
+    },
+    {
+      "type": "url",
+      "id": "button_2_url",
+      "label": "Button 2: goes to",
+      "info": "Empty goes to /pages/pricing"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Greenwich"
+    },
+    {
+      "type": "text",
+      "id": "link",
+      "label": "Link",
+      "default": "(203) 555 0148"
+    },
+    {
+      "type": "url",
+      "id": "link_url",
+      "label": "Link: goes to",
+      "info": "Empty goes to tel:+12035550148"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_2",
+      "label": "Heading 2",
+      "default": "Westport"
+    },
+    {
+      "type": "text",
+      "id": "link_2",
+      "label": "Link 2",
+      "default": "(203) 555 0172"
+    },
+    {
+      "type": "url",
+      "id": "link_2_url",
+      "label": "Link 2: goes to",
+      "info": "Empty goes to tel:+12035550172"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Coffee on Greenwich...",
+      "category": "About"
+    }
+  ]
+}
+{% endschema %}

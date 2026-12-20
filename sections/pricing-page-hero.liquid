@@ -1,0 +1,60 @@
+<section class="page-hero">
+      <div class="container page-hero-grid">
+        <div>
+          <p class="kicker">{{ section.settings.text }}</p>
+          <h1>Our fees, <span class="accent">stated plainly.</span></h1>
+        </div>
+        <div>
+          <p class="lead">{{ section.settings.text_2 }}</p>
+          <div class="fee-toggle" role="group" aria-label="Show fees">
+            <button type="button" data-fee-view="rate" aria-pressed="true">{{ section.settings.button | escape }}</button>
+            <button type="button" data-fee-view="sample" aria-pressed="false">{{ section.settings.button_2 | escape }}</button>
+          </div>
+          <p class="fee-note">{{ section.settings.text_3 }}</p>
+        </div>
+      </div>
+    </section>
+
+{% schema %}
+{
+  "name": "Our fees, stated plainly.",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "Fees"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "Four mandates, each a single published rate. Nothing up front, no marketing invoices, no negotiating the fee down by negotiating the work down."
+    },
+    {
+      "type": "text",
+      "id": "button",
+      "label": "Button",
+      "default": "As a rate"
+    },
+    {
+      "type": "text",
+      "id": "button_2",
+      "label": "Button 2",
+      "default": "On a $6.5M sale"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_3",
+      "label": "Text 3",
+      "default": "$6.5M is our median sale price in 2025."
+    }
+  ],
+  "presets": [
+    {
+      "name": "Our fees, stated plainly.",
+      "category": "Fees"
+    }
+  ]
+}
+{% endschema %}

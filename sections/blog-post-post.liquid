@@ -1,0 +1,60 @@
+<article class="post">
+      <header class="post-head">
+        <div class="container post-narrow">
+          <p class="kicker">{{ section.settings.text }}</p>
+          <h1>{{ article.title | escape }}</h1>
+          <p class="post-meta"><span>From Greenwich Avenue</span><span>{{ article.published_at | date: '%B %-d, %Y' }}</span></p>
+        </div>
+      </header>
+
+      <div class="container post-wide">
+        <figure class="window post-lead">
+          <img src="{% if article.image %}{{ article.image | image_url: width: 1200 }}{% else %}{{ 'img-blog-private-treaty.svg' | asset_url }}{% endif %}" width="1200" height="800" alt="{% if article.image %}{{ article.image.alt | escape }}{% else %}A modern two-story house with a glass ground floor, partly hidden behind a large tree{% endif %}">
+        </figure>
+      </div>
+
+      <div class="container post-narrow">
+        <div class="post-body">
+          {{ article.content }}
+        </div>
+
+        <p class="post-back"><a class="link-arrow" href="{{ section.settings.link_url | default: '/blogs/news' }}">{{ section.settings.link | escape }}</a></p>
+      </div>
+    </article>
+
+{% schema %}
+{
+  "name": "Post",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "The Avenue Letter &middot; Merrow &amp; Lisle"
+    },
+    {
+      "type": "text",
+      "id": "link",
+      "label": "Link",
+      "default": "Back to the Journal"
+    },
+    {
+      "type": "url",
+      "id": "link_url",
+      "label": "Link: goes to",
+      "info": "Empty goes to /blogs/news"
+    }
+  ],
+  "enabled_on": {
+    "templates": [
+      "article"
+    ]
+  },
+  "presets": [
+    {
+      "name": "Post",
+      "category": "The Avenue Letter"
+    }
+  ]
+}
+{% endschema %}

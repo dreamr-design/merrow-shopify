@@ -1,0 +1,123 @@
+<section class="section" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="kicker">{{ section.settings.text }}</p>
+            <h2 id="services-title">Six things we do, <span class="accent">and do only.</span></h2>
+          </div>
+          <p class="muted">No rentals desk, no commercial floor, no franchise. Every mandate is run by a named principal from the first walk-through to the closing table. <a class="link-arrow" href="{{ section.settings.link_url | default: '/pages/pricing' }}">{{ section.settings.link | escape }}</a></p>
+        </div>
+        <ol class="services">
+          <li class="service"><span class="service-num" aria-hidden="true">I</span><div><h3>{{ section.settings.heading }}</h3><p>{{ section.settings.text_2 }}</p></div></li>
+          <li class="service"><span class="service-num" aria-hidden="true">II</span><div><h3>{{ section.settings.heading_2 }}</h3><p>{{ section.settings.text_3 }}</p></div></li>
+          <li class="service"><span class="service-num" aria-hidden="true">III</span><div><h3>{{ section.settings.heading_3 }}</h3><p>{{ section.settings.text_4 }}</p></div></li>
+          <li class="service"><span class="service-num" aria-hidden="true">IV</span><div><h3>{{ section.settings.heading_4 }}</h3><p>{{ section.settings.text_5 }}</p></div></li>
+          <li class="service"><span class="service-num" aria-hidden="true">V</span><div><h3>{{ section.settings.heading_5 }}</h3><p>{{ section.settings.text_6 }}</p></div></li>
+          <li class="service"><span class="service-num" aria-hidden="true">VI</span><div><h3>{{ section.settings.heading_6 }}</h3><p>{{ section.settings.text_7 }}</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+{% schema %}
+{
+  "name": "Six things we do, and...",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "Services"
+    },
+    {
+      "type": "text",
+      "id": "link",
+      "label": "Link",
+      "default": "See our fees"
+    },
+    {
+      "type": "url",
+      "id": "link_url",
+      "label": "Link: goes to",
+      "info": "Empty goes to /pages/pricing"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Seller representation"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "A full campaign for the house: pricing study, preparation, film and print, and negotiation led by a principal."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_2",
+      "label": "Heading 2",
+      "default": "Private treaty sales"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_3",
+      "label": "Text 3",
+      "default": "Off-market sales to a vetted list of buyers, for owners who would rather their house never appear online."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_3",
+      "label": "Heading 3",
+      "default": "Buyer search"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_4",
+      "label": "Text 4",
+      "default": "A retained search for a specific kind of house, including the ones not yet for sale. The retainer is credited at closing."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_4",
+      "label": "Heading 4",
+      "default": "Estate and trust sales"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_5",
+      "label": "Text 5",
+      "default": "Careful sales for executors, trustees and families, coordinated with counsel and sensitive to every timeline."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_5",
+      "label": "Heading 5",
+      "default": "Preparation and staging"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_6",
+      "label": "Text 6",
+      "default": "Our own crew of painters, stylists and gardeners readies the house, paid from the commission, not up front."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_6",
+      "label": "Heading 6",
+      "default": "Private valuations"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_7",
+      "label": "Text 7",
+      "default": "A written opinion of value for owners, lenders and estate planning, delivered within ten working days."
+    }
+  ],
+  "presets": [
+    {
+      "name": "Six things we do, and...",
+      "category": "Home"
+    }
+  ]
+}
+{% endschema %}

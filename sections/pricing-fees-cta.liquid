@@ -1,0 +1,63 @@
+<section class="section band-stone" aria-labelledby="fees-cta-title">
+      <div class="container cta-grid">
+        <div>
+          <p class="kicker">{{ section.settings.text }}</p>
+          <h2 id="fees-cta-title">Start with a valuation, <span class="accent">not a contract.</span></h2>
+          <p class="lead">{{ section.settings.text_2 }}</p>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="{{ section.settings.button_url | default: '/pages/contact' }}">{{ section.settings.button | escape }}</a>
+          <a class="btn btn-ghost" href="{{ section.settings.button_2_url | default: '/pages/about' }}">{{ section.settings.button_2 | escape }}</a>
+        </div>
+      </div>
+    </section>
+
+{% schema %}
+{
+  "name": "Start with a...",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "Next step"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "A written opinion of value within ten working days, and a recommendation on which mandate fits the house."
+    },
+    {
+      "type": "text",
+      "id": "button",
+      "label": "Button",
+      "default": "Request a valuation"
+    },
+    {
+      "type": "url",
+      "id": "button_url",
+      "label": "Button: goes to",
+      "info": "Empty goes to /pages/contact"
+    },
+    {
+      "type": "text",
+      "id": "button_2",
+      "label": "Button 2",
+      "default": "Meet the principals"
+    },
+    {
+      "type": "url",
+      "id": "button_2_url",
+      "label": "Button 2: goes to",
+      "info": "Empty goes to /pages/about"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Start with a...",
+      "category": "Fees"
+    }
+  ]
+}
+{% endschema %}

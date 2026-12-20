@@ -1,0 +1,17 @@
+{
+  "wrapper": "main#main",
+  "sections": {
+    "pagehero": {
+      "type": "blog-page-hero",
+      "settings": {}
+    },
+    "letters": {
+      "type": "blog-letters",
+      "settings": {}
+    }
+  },
+  "order": [
+    "pagehero",
+    "letters"
+  ]
+}

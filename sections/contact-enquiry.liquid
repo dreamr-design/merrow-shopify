@@ -1,0 +1,144 @@
+<section class="section" aria-labelledby="enquiry-title">
+      <div class="container contact-grid">
+        <form class="dossier enquiry" aria-labelledby="enquiry-title" data-slapform-success="Received, and read by a principal before anyone else. We will reply within one working day, in confidence." action="{% if settings.slapform_form_id != blank %}https://api.slapform.com/{{ settings.slapform_form_id | escape }}{% endif %}" method="POST" data-slapform>
+<input class="slap-honey" type="text" name="slap_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <div class="enquiry-head">
+            <span class="plate">No. 00</span>
+            <span class="status">In confidence</span>
+          </div>
+          <div class="dossier-body">
+            <p class="dossier-place">{{ section.settings.text }}</p>
+            <h2 id="enquiry-title">{{ section.settings.heading }}</h2>
+            <p class="dossier-note">{{ section.settings.text_2 }}</p>
+            <label for="enquiry-name">Your name</label>
+            <input id="enquiry-name" name="name" type="text" autocomplete="name" required>
+            <label for="enquiry-email">Your email</label>
+            <input id="enquiry-email" name="email" type="email" autocomplete="email" required placeholder="you@example.com">
+            <label for="enquiry-message">Your message</label>
+            <textarea id="enquiry-message" name="message" rows="6" required placeholder="We are thinking of selling our house in Belle Haven next year and would like a quiet valuation first."></textarea>
+            <button class="btn btn-primary" type="submit">{{ section.settings.button | escape }}</button>
+            <p class="form-status" role="status"></p>
+          </div>
+        </form>
+
+        <div class="contact-side">
+          <p class="kicker">{{ section.settings.text_3 }}</p>
+          <h2>{{ section.settings.heading_2 }}</h2>
+          <p class="muted">{{ section.settings.text_4 }}</p>
+          <div class="offices">
+            <div class="office"><h3>{{ section.settings.heading_3 }}</h3><p>214 Greenwich Avenue<br>Greenwich, CT 06830<br><a href="{{ section.settings.link_url | default: 'tel:+12035550148' }}">{{ section.settings.link | escape }}</a></p></div>
+            <div class="office"><h3>{{ section.settings.heading_4 }}</h3><p>9 Church Lane<br>Westport, CT 06880<br><a href="{{ section.settings.link_2_url | default: 'tel:+12035550172' }}">{{ section.settings.link_2 | escape }}</a></p></div>
+          </div>
+          <dl class="hours">
+            <div><dt>Weekdays</dt><dd>8:30 am to 6 pm</dd></div>
+            <div><dt>Saturday</dt><dd>10 am to 4 pm, viewings by appointment</dd></div>
+            <div><dt>Sunday</dt><dd>Closed, except for open houses</dd></div>
+            <div><dt>Email</dt><dd><a href="{{ section.settings.link_3_url | default: 'mailto:support@dreamr.design' }}">{{ section.settings.link_3 | escape }}</a></dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+{% schema %}
+{
+  "name": "Tell us about the house",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "A private enquiry"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Tell us about the house"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "Nothing you write here is shared, listed or photographed until you say so."
+    },
+    {
+      "type": "text",
+      "id": "button",
+      "label": "Button",
+      "default": "Send in confidence"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_3",
+      "label": "Text 3",
+      "default": "Two offices"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_2",
+      "label": "Heading 2",
+      "default": "Or come and see us"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_4",
+      "label": "Text 4",
+      "default": "Both offices keep the same hours. Coffee is on Greenwich Avenue; the harbor view is on Church Lane."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_3",
+      "label": "Heading 3",
+      "default": "Greenwich"
+    },
+    {
+      "type": "text",
+      "id": "link",
+      "label": "Link",
+      "default": "(203) 555 0148"
+    },
+    {
+      "type": "url",
+      "id": "link_url",
+      "label": "Link: goes to",
+      "info": "Empty goes to tel:+12035550148"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_4",
+      "label": "Heading 4",
+      "default": "Westport"
+    },
+    {
+      "type": "text",
+      "id": "link_2",
+      "label": "Link 2",
+      "default": "(203) 555 0172"
+    },
+    {
+      "type": "url",
+      "id": "link_2_url",
+      "label": "Link 2: goes to",
+      "info": "Empty goes to tel:+12035550172"
+    },
+    {
+      "type": "text",
+      "id": "link_3",
+      "label": "Link 3",
+      "default": "support@dreamr.design"
+    },
+    {
+      "type": "url",
+      "id": "link_3_url",
+      "label": "Link 3: goes to",
+      "info": "Empty goes to mailto:support@dreamr.design"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Tell us about the house",
+      "category": "Contact"
+    }
+  ]
+}
+{% endschema %}

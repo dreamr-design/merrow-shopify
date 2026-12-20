@@ -1,0 +1,116 @@
+<section class="section on-dark" aria-labelledby="history-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="kicker">{{ section.settings.text }}</p>
+            <h2 id="history-title">Twenty-eight years, <span class="accent">in brief.</span></h2>
+          </div>
+        </div>
+        <dl class="ledger">
+          <div><dt>28</dt><dd>years on Greenwich Avenue</dd></div>
+          <div><dt>1,140</dt><dd>houses sold, each by a named principal</dd></div>
+          <div><dt>$4.1B</dt><dd>in total sales since 1998</dd></div>
+          <div><dt>97%</dt><dd>of 2025 sellers would list with us again</dd></div>
+        </dl>
+        <ol class="timeline">
+          <li><span class="year">1998</span><h3>{{ section.settings.heading }}</h3><p>{{ section.settings.text_2 }}</p></li>
+          <li><span class="year">2004</span><h3>{{ section.settings.heading_2 }}</h3><p>{{ section.settings.text_3 }}</p></li>
+          <li><span class="year">2011</span><h3>{{ section.settings.heading_3 }}</h3><p>{{ section.settings.text_4 }}</p></li>
+          <li><span class="year">2016</span><h3>{{ section.settings.heading_4 }}</h3><p>{{ section.settings.text_5 }}</p></li>
+          <li><span class="year">2020</span><h3>{{ section.settings.heading_5 }}</h3><p>{{ section.settings.text_6 }}</p></li>
+          <li><span class="year">2026</span><h3>{{ section.settings.heading_6 }}</h3><p>{{ section.settings.text_7 }}</p></li>
+        </ol>
+      </div>
+    </section>
+
+{% schema %}
+{
+  "name": "Twenty-eight years,...",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "Since 1998"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Two desks in a carriage house"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "Honor Merrow and Julian Lisle open behind a bookshop at 214 Greenwich Avenue."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_2",
+      "label": "Heading 2",
+      "default": "The first private treaty"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_3",
+      "label": "Text 3",
+      "default": "A Round Hill estate sells to a buyer from the list, without a single public photograph."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_3",
+      "label": "Heading 3",
+      "default": "Westport opens"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_4",
+      "label": "Text 4",
+      "default": "Margaux Whitcombe opens the Church Lane office to cover the shoreline east of the Saugatuck."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_4",
+      "label": "Heading 4",
+      "default": "The studio"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_5",
+      "label": "Text 5",
+      "default": "Film, photography and a preparation crew come in-house, paid from the fee, never up front."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_5",
+      "label": "Heading 5",
+      "default": "Fees go public"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_6",
+      "label": "Text 6",
+      "default": "We publish our full fee schedule, one rate per mandate, and have not changed it since."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_6",
+      "label": "Heading 6",
+      "default": "Still fourteen"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_7",
+      "label": "Text 7",
+      "default": "Six principals, two offices, and the same limit on listings we set in the first year."
+    }
+  ],
+  "presets": [
+    {
+      "name": "Twenty-eight years,...",
+      "category": "About"
+    }
+  ]
+}
+{% endschema %}

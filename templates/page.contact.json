@@ -1,0 +1,22 @@
+{
+  "wrapper": "main#main",
+  "sections": {
+    "pagehero": {
+      "type": "contact-page-hero",
+      "settings": {}
+    },
+    "enquiry": {
+      "type": "contact-enquiry",
+      "settings": {}
+    },
+    "next": {
+      "type": "contact-next",
+      "settings": {}
+    }
+  },
+  "order": [
+    "pagehero",
+    "enquiry",
+    "next"
+  ]
+}

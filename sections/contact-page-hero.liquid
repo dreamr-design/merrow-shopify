@@ -1,0 +1,35 @@
+<section class="page-hero">
+      <div class="container page-hero-grid">
+        <div>
+          <p class="kicker">{{ section.settings.text }}</p>
+          <h1>Write to a principal, <span class="accent">in confidence.</span></h1>
+        </div>
+        <p class="lead">{{ section.settings.text_2 }}</p>
+      </div>
+    </section>
+
+{% schema %}
+{
+  "name": "Write to a principal,...",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "Contact"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "Selling next spring, buying a house that is not for sale, or settling an estate: tell us a little, and the principal for your town replies within one working day."
+    }
+  ],
+  "presets": [
+    {
+      "name": "Write to a principal,...",
+      "category": "Contact"
+    }
+  ]
+}
+{% endschema %}

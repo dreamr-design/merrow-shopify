@@ -1,0 +1,107 @@
+<a class="skip" href="{{ section.settings.link_url | default: '#main' }}">{{ section.settings.link | escape }}</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="{{ routes.root_url }}" aria-label="{{ section.settings.logo_spoken_name | escape }}">
+        <svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true" fill="none" stroke="currentColor"><rect x="1.5" y="1.5" width="37" height="37" stroke-width="3"/><path d="M20 3v34M3 14h34M11.5 3v11M28.5 3v11" stroke-width="1.5"/></svg>
+        <span class="logo-word">{{ section.settings.logo | escape }}<small>{{ section.settings.logo_2 | escape }}</small></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">{{ section.settings.text | escape }} <span class="menu-bars" aria-hidden="true"></span></button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul>
+          {% if section.settings.menu.links.size > 0 %}{% for link in section.settings.menu.links %}<li><a href="{{ link.url }}"{% if link.active %} aria-current="page"{% endif %}>{{ link.title | escape }}</a></li>{% endfor %}{% else %}<li><a href="{{ routes.root_url }}"{% if template.name == 'index' %} aria-current="page"{% endif %}>Home</a></li>
+          <li><a href="{{ routes.root_url }}#listings">Listings</a></li>
+          <li><a href="/pages/pricing"{% if template == 'page.pricing' %} aria-current="page"{% endif %}>Fees</a></li>
+          <li><a href="/pages/about"{% if template == 'page.about' %} aria-current="page"{% endif %}>About</a></li>
+          <li><a href="/blogs/news"{% if template.name == 'blog' %} aria-current="page"{% endif %}>Journal</a></li>
+          <li><a href="/pages/contact"{% if template == 'page.contact' %} aria-current="page"{% endif %}>Contact</a></li>{% endif %}<li class="shop-links">{% if shop.customer_accounts_enabled %}<a href="{{ routes.account_url }}"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg><span class="shop-hidden">{{ 'shop.header.account' | t }}</span></a>{% endif %}<a href="{{ routes.cart_url }}"{% if template.name == 'cart' %} aria-current="page"{% endif %}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h18v14H3zM8 8V6a4 4 0 0 1 8 0v2"/></svg><span class="shop-links__count" aria-hidden="true">{{ cart.item_count }}</span><span class="shop-hidden">{{ 'shop.header.cart' | t: count: cart.item_count }}</span></a></li>
+          <li class="nav-cta-mobile"><a class="btn btn-primary" href="{{ section.settings.button_url | default: '/pages/contact' }}">{{ section.settings.button | escape }}</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn-primary header-cta" href="{{ section.settings.button_2_url | default: '/pages/contact' }}">{{ section.settings.button_2 | escape }}</a>
+    </div>
+  </header>
+
+{% schema %}
+{
+  "name": "Header",
+  "settings": [
+    {
+      "type": "link_list",
+      "id": "menu",
+      "label": "Menu",
+      "default": "main-menu"
+    },
+    {
+      "type": "text",
+      "id": "link",
+      "label": "Link",
+      "default": "Skip to content"
+    },
+    {
+      "type": "url",
+      "id": "link_url",
+      "label": "Link: goes to",
+      "info": "Empty goes to #main"
+    },
+    {
+      "type": "text",
+      "id": "logo",
+      "label": "Logo",
+      "default": "Merrow & Lisle"
+    },
+    {
+      "type": "text",
+      "id": "logo_2",
+      "label": "Logo 2",
+      "default": "Private Real Estate"
+    },
+    {
+      "type": "text",
+      "id": "logo_spoken_name",
+      "label": "Logo spoken name",
+      "default": "Merrow and Lisle, home"
+    },
+    {
+      "type": "text",
+      "id": "text",
+      "label": "Text",
+      "default": "Menu"
+    },
+    {
+      "type": "text",
+      "id": "button",
+      "label": "Button",
+      "default": "Private valuation"
+    },
+    {
+      "type": "url",
+      "id": "button_url",
+      "label": "Button: goes to",
+      "info": "Empty goes to /pages/contact"
+    },
+    {
+      "type": "text",
+      "id": "button_2",
+      "label": "Button 2",
+      "default": "Private valuation"
+    },
+    {
+      "type": "url",
+      "id": "button_2_url",
+      "label": "Button 2: goes to",
+      "info": "Empty goes to /pages/contact"
+    }
+  ],
+  "enabled_on": {
+    "groups": [
+      "header"
+    ]
+  },
+  "presets": [
+    {
+      "name": "Header"
+    }
+  ]
+}
+{% endschema %}

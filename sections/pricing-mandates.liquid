@@ -1,0 +1,229 @@
+<section class="section" aria-labelledby="mandates-title">
+      <div class="container">
+        <h2 id="mandates-title" class="sr-only">{{ section.settings.heading }}</h2>
+        <div class="plans">
+          <article class="plan">
+            <h3>{{ section.settings.heading_2 }}</h3>
+            <p class="plan-for">{{ section.settings.text }}</p>
+            <p class="plan-price" data-rate="2%" data-sample="$130,000">{{ section.settings.text_2 }}</p>
+            <p class="plan-unit" data-unit-rate="of the purchase price, after a $12,500 retainer" data-unit-sample="on a $6.5M purchase, less the $12,500 retainer">{{ section.settings.text_3 }}</p>
+            <ul>
+              <li>Retainer credited in full at closing</li>
+              <li>Search across listed and unlisted houses</li>
+              <li>Survey, inspection and zoning review</li>
+              <li>Negotiation led by a principal</li>
+            </ul>
+            <a class="btn btn-ghost" href="{{ section.settings.button_url | default: '/pages/contact' }}">{{ section.settings.button | escape }}</a>
+          </article>
+
+          <article class="plan">
+            <h3>{{ section.settings.heading_3 }}</h3>
+            <p class="plan-for">{{ section.settings.text_4 }}</p>
+            <p class="plan-price" data-rate="1.9%" data-sample="$123,500">{{ section.settings.text_5 }}</p>
+            <p class="plan-unit" data-unit-rate="of the sale price, paid at closing" data-unit-sample="on a $6.5M sale, paid at closing">{{ section.settings.text_6 }}</p>
+            <ul>
+              <li>Offered to a named list of vetted buyers</li>
+              <li>Viewings by appointment, always accompanied</li>
+              <li>Confidentiality letter from every party</li>
+              <li>Private dossier and floor plans</li>
+            </ul>
+            <a class="btn btn-ghost" href="{{ section.settings.button_2_url | default: '/pages/contact' }}">{{ section.settings.button_2 | escape }}</a>
+          </article>
+
+          <article class="plan plan-featured">
+            <span class="badge">Chosen by most sellers</span>
+            <h3>{{ section.settings.heading_4 }}</h3>
+            <p class="plan-for">{{ section.settings.text_7 }}</p>
+            <p class="plan-price" data-rate="2.5%" data-sample="$162,500">{{ section.settings.text_8 }}</p>
+            <p class="plan-unit" data-unit-rate="of the sale price, paid at closing" data-unit-sample="on a $6.5M sale, paid at closing">{{ section.settings.text_9 }}</p>
+            <ul>
+              <li>Everything in Private Treaty, first</li>
+              <li>Film and photography by our studio</li>
+              <li>Preparation crew: paint, styling, gardens</li>
+              <li>Printed house book and broker previews</li>
+              <li>Public listing and MLS syndication</li>
+            </ul>
+            <a class="btn btn-champagne" href="{{ section.settings.button_3_url | default: '/pages/contact' }}">{{ section.settings.button_3 | escape }}</a>
+          </article>
+
+          <article class="plan">
+            <h3>{{ section.settings.heading_5 }}</h3>
+            <p class="plan-for">{{ section.settings.text_10 }}</p>
+            <p class="plan-price" data-rate="2.9%" data-sample="$188,500">{{ section.settings.text_11 }}</p>
+            <p class="plan-unit" data-unit-rate="of the sale price, paid at closing" data-unit-sample="on a $6.5M sale, paid at closing">{{ section.settings.text_12 }}</p>
+            <ul>
+              <li>Everything in Signature Listing</li>
+              <li>Coordination with counsel and trustees</li>
+              <li>Contents, art and archive referrals</li>
+              <li>International buyer syndication</li>
+              <li>Monthly written report to the estate</li>
+            </ul>
+            <a class="btn btn-ghost" href="{{ section.settings.button_4_url | default: '/pages/contact' }}">{{ section.settings.button_4 | escape }}</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+{% schema %}
+{
+  "name": "The four mandates",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "The four mandates"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_2",
+      "label": "Heading 2",
+      "default": "Buyer Search"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "For buyers who know the house they want, listed or not."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "2%"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_3",
+      "label": "Text 3",
+      "default": "of the purchase price, after a $12,500 retainer"
+    },
+    {
+      "type": "text",
+      "id": "button",
+      "label": "Button",
+      "default": "Start a search"
+    },
+    {
+      "type": "url",
+      "id": "button_url",
+      "label": "Button: goes to",
+      "info": "Empty goes to /pages/contact"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_3",
+      "label": "Heading 3",
+      "default": "Private Treaty"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_4",
+      "label": "Text 4",
+      "default": "For sellers who would rather the house never appear online."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_5",
+      "label": "Text 5",
+      "default": "1.9%"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_6",
+      "label": "Text 6",
+      "default": "of the sale price, paid at closing"
+    },
+    {
+      "type": "text",
+      "id": "button_2",
+      "label": "Button 2",
+      "default": "Enquire privately"
+    },
+    {
+      "type": "url",
+      "id": "button_2_url",
+      "label": "Button 2: goes to",
+      "info": "Empty goes to /pages/contact"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_4",
+      "label": "Heading 4",
+      "default": "Signature Listing"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_7",
+      "label": "Text 7",
+      "default": "The full campaign, for a house that deserves to be seen."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_8",
+      "label": "Text 8",
+      "default": "2.5%"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_9",
+      "label": "Text 9",
+      "default": "of the sale price, paid at closing"
+    },
+    {
+      "type": "text",
+      "id": "button_3",
+      "label": "Button 3",
+      "default": "Book a valuation"
+    },
+    {
+      "type": "url",
+      "id": "button_3_url",
+      "label": "Button 3: goes to",
+      "info": "Empty goes to /pages/contact"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_5",
+      "label": "Heading 5",
+      "default": "Estate Mandate"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_10",
+      "label": "Text 10",
+      "default": "For estates, trusts, and sales of more than one parcel."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_11",
+      "label": "Text 11",
+      "default": "2.9%"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_12",
+      "label": "Text 12",
+      "default": "of the sale price, paid at closing"
+    },
+    {
+      "type": "text",
+      "id": "button_4",
+      "label": "Button 4",
+      "default": "Speak with Julian"
+    },
+    {
+      "type": "url",
+      "id": "button_4_url",
+      "label": "Button 4: goes to",
+      "info": "Empty goes to /pages/contact"
+    }
+  ],
+  "presets": [
+    {
+      "name": "The four mandates",
+      "category": "Fees"
+    }
+  ]
+}
+{% endschema %}

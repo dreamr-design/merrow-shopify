@@ -1,0 +1,78 @@
+<section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <p class="kicker">{{ section.settings.text }}</p>
+            <h1>Houses of consequence, <span class="accent">sold with discretion.</span></h1>
+            <p class="lead">{{ section.settings.text_2 }}</p>
+            <div class="btn-row">
+              <a class="btn btn-primary" href="{{ section.settings.button_url | default: '#listings' }}">{{ section.settings.button | escape }}</a>
+              <a class="btn btn-ghost" href="{{ section.settings.button_2_url | default: '/pages/contact' }}">{{ section.settings.button_2 | escape }}</a>
+            </div>
+          </div>
+          <div>
+            <figure class="window">
+              <img src="{{ 'img-ashby-oak.jpg' | asset_url }}" width="1600" height="1067" alt="A modern timber and glass house at dusk, lit from within, beneath a broad old oak">
+            </figure>
+            <p class="window-caption"><span><strong>No. 01</strong> Ashby Oak House, Mid Country, Greenwich</span><span>Private treaty, by appointment</span></p>
+          </div>
+        </div>
+
+        <dl class="ledger">
+          <div><dt>$4.1B</dt><dd>in houses sold since the firm opened in 1998</dd></div>
+          <div><dt>38%</dt><dd>of our sales closed quietly, without a public listing</dd></div>
+          <div><dt>61</dt><dd>median days from signed mandate to contract</dd></div>
+          <div><dt>14</dt><dd>listings per principal at a time, and never more</dd></div>
+        </dl>
+      </div>
+    </section>
+
+{% schema %}
+{
+  "name": "Houses of...",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "Greenwich &middot; Darien &middot; Westport"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "Merrow &amp; Lisle represents a small number of remarkable houses on the Connecticut Gold Coast each year. Some are listed. Many are not."
+    },
+    {
+      "type": "text",
+      "id": "button",
+      "label": "Button",
+      "default": "View current listings"
+    },
+    {
+      "type": "url",
+      "id": "button_url",
+      "label": "Button: goes to",
+      "info": "Empty goes to #listings"
+    },
+    {
+      "type": "text",
+      "id": "button_2",
+      "label": "Button 2",
+      "default": "Request a valuation"
+    },
+    {
+      "type": "url",
+      "id": "button_2_url",
+      "label": "Button 2: goes to",
+      "info": "Empty goes to /pages/contact"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Houses of...",
+      "category": "Home"
+    }
+  ]
+}
+{% endschema %}

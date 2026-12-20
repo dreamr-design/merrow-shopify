@@ -1,0 +1,75 @@
+<section class="section on-dark" aria-labelledby="next-title">
+      <div class="container treaty-grid">
+        <div>
+          <p class="kicker">{{ section.settings.text }}</p>
+          <h2 id="next-title">What happens next, <span class="accent">and when.</span></h2>
+          <ol class="steps">
+            <li><div><h3>{{ section.settings.heading }}</h3><p>{{ section.settings.text_2 }}</p></div></li>
+            <li><div><h3>{{ section.settings.heading_2 }}</h3><p>{{ section.settings.text_3 }}</p></div></li>
+            <li><div><h3>{{ section.settings.heading_3 }}</h3><p>{{ section.settings.text_4 }}</p></div></li>
+          </ol>
+        </div>
+        <div>
+          <figure class="window window-tall">
+            <img src="{{ 'img-steel-interior.jpg' | asset_url }}" width="1600" height="1067" loading="lazy" alt="Interior with floor-to-ceiling steel-framed windows, a floating timber stair and a view out to a pool terrace">
+          </figure>
+          <p class="window-caption"><span><strong>Sold 2026</strong> A stair hall in Darien</span><span>Signature listing, 41 days</span></p>
+        </div>
+      </div>
+    </section>
+
+{% schema %}
+{
+  "name": "What happens next,...",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "After you write"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "A reply within a day"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "The principal for your town writes back personally, never an assistant and never a newsletter."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_2",
+      "label": "Heading 2",
+      "default": "A conversation, not a pitch"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_3",
+      "label": "Text 3",
+      "default": "Coffee, a call or a walk around the garden. We ask about the house and the timeline, and you ask about our fees."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_3",
+      "label": "Heading 3",
+      "default": "A written opinion of value"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_4",
+      "label": "Text 4",
+      "default": "If you want one, it arrives within ten working days, with a recommendation on which mandate fits."
+    }
+  ],
+  "presets": [
+    {
+      "name": "What happens next,...",
+      "category": "Contact"
+    }
+  ]
+}
+{% endschema %}

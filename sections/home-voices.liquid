@@ -1,0 +1,71 @@
+<section class="section" aria-labelledby="voices-title">
+      <div class="container">
+        <div class="quote-grid">
+          <figure class="window">
+            <img src="{{ 'img-steel-interior.jpg' | asset_url }}" width="1600" height="1067" loading="lazy" alt="Interior with floor-to-ceiling steel-framed windows, a floating timber stair and a view out to a pool terrace">
+          </figure>
+          <div>
+            <p class="kicker">{{ section.settings.text }}</p>
+            <h2 id="voices-title" class="sr-only">{{ section.settings.heading }}</h2>
+            <blockquote class="quote-main">
+              <p>{{ section.settings.text_2 }}</p>
+              <cite>Sellers, Belle Haven, 2025</cite>
+            </blockquote>
+            <div class="quote-row">
+              <blockquote>
+                <p>{{ section.settings.text_3 }}</p>
+                <cite>Buyers, Old Greenwich, 2024</cite>
+              </blockquote>
+              <blockquote>
+                <p>{{ section.settings.text_4 }}</p>
+                <cite>Executor, Darien, 2025</cite>
+              </blockquote>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+{% schema %}
+{
+  "name": "In their words",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "Clients"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "In their words"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "They told us not to list it. Three weeks later we had two offers from families who had been waiting years for exactly our street."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_3",
+      "label": "Text 3",
+      "default": "Honor found us a house that was never for sale. The retainer came back to us at closing, as promised."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_4",
+      "label": "Text 4",
+      "default": "Settling my mother's estate was hard. Selling her house, with Julian, was not."
+    }
+  ],
+  "presets": [
+    {
+      "name": "In their words",
+      "category": "Home"
+    }
+  ]
+}
+{% endschema %}

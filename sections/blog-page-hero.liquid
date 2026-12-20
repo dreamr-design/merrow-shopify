@@ -1,0 +1,35 @@
+<section class="page-hero">
+      <div class="container page-hero-grid">
+        <div>
+          <p class="kicker">{{ section.settings.text }}</p>
+          <h1>The Avenue Letter, <span class="accent">from six principals.</span></h1>
+        </div>
+        <p class="lead">{{ section.settings.text_2 }}</p>
+      </div>
+    </section>
+
+{% schema %}
+{
+  "name": "The Avenue Letter,...",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "Journal"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "Notes on selling, buying and keeping remarkable houses on the Gold Coast, written at our desks on Greenwich Avenue and Church Lane. One letter every six weeks or so, never a market forecast."
+    }
+  ],
+  "presets": [
+    {
+      "name": "The Avenue Letter,...",
+      "category": "The Avenue Letter"
+    }
+  ]
+}
+{% endschema %}
